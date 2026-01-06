@@ -1,0 +1,60 @@
+.section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 1.2rem;
+}
+
+.section .title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.section .expand-card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    /* Cut extra content beyond the the box */
+    overflow: hidden;
+    /* transition for open */
+    transition: all 0.4s ease;
+}
+
+.section .expand-card summary {
+    padding: 24px;
+    /* deleting deafult arrow from detail+summary */
+    list-style: none;
+    cursor: pointer;
+}
+
+.expand-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.section .expand-card summary .note {
+    line-height: 1.8;
+    margin-top: 0.5rem;
+    color: #9ca3af;
+}
+
+.section .expand-card summary .see-more {
+    font-weight: 600;
+    margin-top: 1rem;
+    /* enabling to use margin-top element */
+    display: inline-block;
+}
+
+.section .expand-card .expand-content {
+    padding: 0 2rem 2rem;
+    /* Practice */
+    max-height: none;
+    padding: 0 1.5rem 1.5rem;
+    /* scrollable */
+    overflow-y: auto;
+    max-height: 300px;
+}
+
+/* open => attribute selector */
+.section .expand-card[open] {
+    background: rgba(56,189,248,0.12);
+}

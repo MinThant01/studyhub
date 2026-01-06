@@ -1,0 +1,24 @@
+.footer {
+    padding: 25px;
+    text-align: center;
+    background-color: #020617;
+    color: #94a3b8;
+}
+
+.footer p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer p a {
+    color: #38bdf8;
+    transition: all 0.3s ease;
+}
+
+.footer p a:hover {
+    color: #22d3ee;
+}
+
+.footer p strong {
+    color: #38bdf8;
+}
