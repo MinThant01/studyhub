@@ -1,0 +1,15 @@
+.about_section {
+    padding: 80px 10%;
+    text-align: center;
+    background-color: #0f172a;
+}
+
+.about_section .about_title {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about_section .about_text {
+    color: #cbd5f5;
+    margin: auto;
+}

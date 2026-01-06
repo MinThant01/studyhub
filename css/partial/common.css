@@ -1,0 +1,5 @@
+.blue {
+    background: linear-gradient(135deg, #7dd3fc, #38bdf8);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

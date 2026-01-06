@@ -1,0 +1,72 @@
+.resources {
+    padding: 60px 6%;
+}
+
+.resources .section-title {
+    text-align: center;
+    color: #e7e7e7;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.resources .section-subtitle {
+    color: #aaa;
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 4rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #aaa;
+}
+
+.resources .resources-list {
+    margin: 0 auto;
+    max-width: 800px;
+    padding-left: 0;
+}
+
+.resources .resources-list .resources-item {
+    position: relative;
+    margin-bottom: 3rem;
+    transition: all 0.3s ease;
+    padding-left: 2.5rem;
+}
+
+.resources .resources-list .resources-item:hover {
+    transform: translateX(6px);
+}
+
+.resources .resources-list .resources-item .resources-line {
+    position: absolute;
+    left: 0;
+    top: 0.3rem;
+    width: 4px;
+    height: 100%;
+    background: #222;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.resources .resources-list .resources-item:hover .resources-line {
+    background: linear-gradient(180deg, #38bdf8, #22d3ee);
+}
+
+.resources .resources-list .resources-item h4 {
+    font-size: 1.5rem;
+    margin-bottom: 0.3rem;
+}
+
+.resources .resources-list .resources-item a {
+    color: #fff;
+}
+
+.resources .resources-list .resources-item .resource-meta {
+    color: #38bdf8;
+    font-size: 1rem;
+    margin-bottom: 0.8rem;
+}
+
+.resources .resources-list .resources-item .resource-desc {
+    font-size: 1rem;
+    color: #ccc;
+    line-height: 1.8;
+}
